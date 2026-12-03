@@ -1,6 +1,6 @@
 import { ExpoConfig, ConfigContext } from 'expo/config';
 
-const PRODUCT_NAME = process.env.EXPO_PUBLIC_PRODUCT_NAME;
+const PRODUCT_NAME = process.env.EXPO_PUBLIC_PRODUCT_NAME || 'Gift App';
 
 export default ({ config }: ConfigContext): ExpoConfig => ({
   ...config,

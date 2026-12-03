@@ -42,7 +42,7 @@ const tokenCache = {
 };
 
 let persistor = persistStore(store);
-const publishableKey = process.env.CLERK_PUBLISHABLE_KEY;
+const publishableKey = process.env.EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY;
 
 if (!publishableKey) {
   throw new Error(
